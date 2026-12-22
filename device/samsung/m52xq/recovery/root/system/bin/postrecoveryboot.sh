@@ -27,3 +27,6 @@ umount "/tmp/vendor";
 rm -r "/tmp/vendor";
 
 exit 0;
+
+# Wake Synaptics touch controller (m52xq touch fix)
+echo fix_active_mode > /sys/class/sec/tsp/cmd
