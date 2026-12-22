@@ -6,7 +6,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/shrp_m52xq.mk
+    $(LOCAL_DIR)/twrp_m52xq.mk
 
 COMMON_LUNCH_CHOICES := \
-    shrp_m52xq-eng
+    twrp_m52xq-eng

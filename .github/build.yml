@@ -61,15 +61,15 @@ jobs:
           mkdir -p ~/shrp/device/samsung
           cp -r "$GITHUB_WORKSPACE/repo/device/samsung/m52xq" ~/shrp/device/samsung/m52xq
           ls ~/shrp/device/samsung/m52xq
-          test -f ~/shrp/device/samsung/m52xq/shrp_m52xq.mk
-          test -d ~/shrp/vendor/shrp/config || { echo "vendor/shrp missing - manifest problem"; exit 1; }
+          test -f ~/shrp/device/samsung/m52xq/twrp_m52xq.mk
+          test -d ~/shrp/vendor/shrp || { echo "vendor/shrp missing - manifest problem"; exit 1; }
 
       - name: Build recovery
         run: |
           cd ~/shrp
           export ALLOW_MISSING_DEPENDENCIES=true
           . build/envsetup.sh
-          lunch shrp_m52xq-eng
+          lunch twrp_m52xq-eng
           mka -j"$(nproc)" recoveryimage
           df -h
           ls -lh out/target/product/m52xq/recovery.img
