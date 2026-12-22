@@ -161,3 +161,7 @@ SHRP_NO_SAR_AUTOMOUNT := true
 SHRP_EXPRESS := true
 SHRP_STATUSBAR_RIGHT_PADDING := 20
 SHRP_STATUSBAR_LEFT_PADDING := 20
+
+# Touch controller does not wake after screen blank (m52xq)
+TW_NO_SCREEN_TIMEOUT := true
+TW_NO_SCREEN_BLANK := true
